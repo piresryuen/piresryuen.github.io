@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Caloria Plus - VoidNox</title>
+  <style>
+    :root {
+      --bg: #f6f2ea;
+      --panel: #fffaf1;
+      --text: #1f2a1f;
+      --muted: #5d695e;
+      --accent: #2d6a4f;
+      --accent-2: #d68c45;
+      --border: #e6dccb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(180deg, #f7efe4 0%, #f3f6ef 100%);
+      color: var(--text);
+    }
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 32px 20px 56px;
+    }
+    .hero, .card {
+      background: rgba(255,255,255,0.86);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    }
+    .hero h1 {
+      margin: 0 0 12px;
+      font-size: 40px;
+      line-height: 1.05;
+    }
+    .hero p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1.5;
+    }
+    .grid {
+      display: grid;
+      gap: 18px;
+      margin-top: 20px;
+    }
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 22px;
+    }
+    .card p, .card li {
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    ul {
+      margin: 10px 0 0;
+      padding-left: 18px;
+    }
+    .actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 18px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 18px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 700;
+      border: 1px solid transparent;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: white;
+    }
+    .btn-secondary {
+      background: transparent;
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+    .footer {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: 14px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <h1>Caloria Plus</h1>
+      <p>Aplicativo de organização alimentar da VoidNox para acompanhar calorias, água, refeições e macronutrientes de forma simples.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="./privacy.html">Política de Privacidade</a>
+        <a class="btn btn-secondary" href="./app-ads.txt">app-ads.txt</a>
+      </div>
+    </section>
+
+    <div class="grid">
+      <section class="card">
+        <h2>Sobre o app</h2>
+        <p>O Caloria Plus ajuda o usuário a registrar refeições, metas de calorias, água, perfil corporal e histórico alimentar. Os dados principais ficam armazenados localmente no aparelho.</p>
+      </section>
+
+      <section class="card">
+        <h2>Links úteis</h2>
+        <ul>
+          <li><a href="./privacy.html">Política de Privacidade</a></li>
+          <li><a href="./app-ads.txt">Arquivo app-ads.txt</a></li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="footer">
+      VoidNox
+    </div>
+  </div>
+</body>
+</html>
